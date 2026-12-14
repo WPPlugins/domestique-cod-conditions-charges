@@ -1,0 +1,59 @@
+.codrf { max-width: 1040px; }
+.codrf .codrf-wide { width: 100%; }
+.codrf .form-table { margin-top: 0; }
+.codrf .form-table th { width: 190px; padding: 22px 10px 16px 0; }
+.codrf .form-table td { vertical-align: top; padding: 14px 10px; }
+
+/* Top switch and tabs */
+.codrf .codrf-enable { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 12px 16px; margin: 16px 0 0; }
+.codrf .codrf-enable input { margin: 0 6px 0 0; }
+.codrf .codrf-enable label { font-weight: 600; }
+.codrf .codrf-tabs { margin: 20px 0 0; }
+.codrf .codrf-badge { display: inline-block; min-width: 18px; padding: 0 7px; margin-left: 4px; border-radius: 9px; background: #e5f0fa; color: #135e96; font-size: 11px; line-height: 18px; text-align: center; font-weight: 600; vertical-align: 1px; }
+.codrf .nav-tab-active .codrf-badge { background: #2271b1; color: #fff; }
+
+/* Panels */
+.codrf .codrf-panel { background: #fff; border: 1px solid #c3c4c7; border-top: 0; padding: 6px 20px 10px; }
+.codrf .codrf-panel + .codrf-panel { border-top: 1px solid #c3c4c7; margin-top: 16px; }
+.codrf .codrf-panel h2 { margin: 16px 0 4px; font-size: 15px; }
+.codrf .codrf-panel > .description { margin: 0 0 4px; }
+
+/* "[Hide COD for ▾] [field]" */
+.codrf .codrf-rule { display: flex; align-items: flex-start; gap: 8px; }
+.codrf .codrf-mode-select { flex: 0 0 170px; margin: 0; }
+.codrf .codrf-rule-field { flex: 1 1 auto; min-width: 0; }
+.codrf .codrf-rule-field .select2-container { width: 100% !important; }
+.codrf .codrf-rule textarea { min-height: 40px; }
+.codrf .codrf-match { display: flex; align-items: center; gap: 8px; margin: 8px 0 0 178px; color: #50575e; }
+.codrf .codrf-match select { margin: 0; }
+
+/* Controls on one line, vertically centred */
+.codrf .codrf-inline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.codrf .codrf-inline label { display: inline-flex; align-items: center; gap: 6px; margin: 0; }
+.codrf .codrf-inline input,
+.codrf .codrf-inline select { margin: 0; vertical-align: middle; }
+.codrf input.codrf-num { width: 110px; }
+
+/* Import card */
+.codrf .codrf-card { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #2271b1; padding: 4px 16px 12px; margin: 16px 0; }
+.codrf .codrf-card-slim { padding: 0 16px; border-left-color: #00a32a; }
+.codrf .codrf-card-slim p { display: flex; align-items: center; gap: 12px; margin: 10px 0; }
+
+/* Tables inside fields */
+.codrf .codrf-overrides,
+.codrf .codrf-messages { max-width: 640px; }
+.codrf .codrf-overrides td,
+.codrf .codrf-messages td { vertical-align: middle; padding: 6px 10px; }
+.codrf .codrf-overrides td:last-child { width: 130px; text-align: right; }
+.codrf .codrf-messages td:first-child { width: 190px; }
+.codrf .codrf-messages input { width: 100%; margin: 0; }
+.codrf .codrf-details { margin-top: 12px; }
+.codrf .codrf-details summary { cursor: pointer; color: #2271b1; margin-bottom: 8px; }
+
+.codrf p.submit { margin-top: 8px; }
+
+@media (max-width: 782px) {
+	.codrf .codrf-rule { flex-direction: column; }
+	.codrf .codrf-mode-select { flex-basis: auto; width: 100%; }
+	.codrf .codrf-match { margin-left: 0; }
+}

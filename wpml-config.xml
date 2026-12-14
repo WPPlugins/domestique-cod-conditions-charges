@@ -1,0 +1,25 @@
+<wpml-config>
+	<!-- Texts customers see at checkout, translatable per language in WPML (String Translation) and Polylang (Strings translations). -->
+	<admin-texts>
+		<key name="codrf_settings">
+			<key name="fee_label" />
+			<key name="messages">
+				<key name="generic" />
+				<key name="country" />
+				<key name="state" />
+				<key name="postcode" />
+				<key name="city" />
+				<key name="zone" />
+				<key name="method" />
+				<key name="role" />
+				<key name="product" />
+				<key name="category" />
+				<key name="shipping_class" />
+				<key name="min_total" />
+				<key name="max_total" />
+				<key name="max_weight" />
+				<key name="virtual" />
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>
